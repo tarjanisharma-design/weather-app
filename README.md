@@ -70,9 +70,12 @@ Evaluated top to bottom; first match wins. Uses raw temperature, humidity and wi
 | 7 | temp < 20 °C | 🧥 | Cool & Crisp | A light jacket will serve you well. |
 | 8 | anything else | 🙂 | Mild Mood | Nothing extreme — a balanced day ahead. |
 
-## Deploying
+## Live site & deploying
 
-The repository is a plain static site, so Vercel detects it with no framework or build settings. This copy is deployed at the production URL shared alongside the delivery of the project.
+- **Live:** [skycred-weather-app.vercel.app](https://skycred-weather-app.vercel.app/)
+- **Source:** [github.com/tarjanisharma-design/weather-app](https://github.com/tarjanisharma-design/weather-app)
+
+The repository is a plain static site, so Vercel detects it with no framework or build settings. There are no environment variables to configure on Vercel; the WeatherAPI key is inline in `index.html` for v1. To redeploy, import the GitHub repository into Vercel (or run `vercel --prod` with the Vercel CLI).
 
 ## Credits
 
